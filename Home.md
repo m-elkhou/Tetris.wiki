@@ -79,3 +79,29 @@ Le fait de changer l’image à partir de ces deux boutons affiche automatiqueme
 **Music** :
 Cette fonctionnalité permet d’arrêter ou activer la musique pendant le jeu.<br/>
 
+<img src="https://github.com/m-elkhou/Tetris/blob/master/Screenshots/10.png" align="center" height="500" width="750"/>
+<br/><br/>
+
+<img src="https://github.com/m-elkhou/Tetris/blob/master/Screenshots/11.png" align="center" height="500" width="750"/>
+<br/><br/>
+
+<img src="https://github.com/m-elkhou/Tetris/blob/master/Screenshots/12.png" align="center" height="500" width="750"/>
+<br/><br/>
+
+<img src="https://github.com/m-elkhou/Tetris/blob/master/Screenshots/13.png" align="center" height="500" width="750"/>
+<br/><br/>
+
+<img src="https://github.com/m-elkhou/Tetris/blob/master/Screenshots/14.png" align="center" height="500" width="750"/>
+<br/><br/>
+
+<img src="https://github.com/m-elkhou/Tetris/blob/master/Screenshots/15.png" align="center" height="500" width="750"/>
+<br/><br/>
+
+<img src="https://github.com/m-elkhou/Tetris/blob/master/Screenshots/16.png" align="center" height="500" width="750"/>
+<br/><br/>
+
+<img src="https://github.com/m-elkhou/Tetris/blob/master/Screenshots/17.png" align="center" height="500" width="750"/>
+<br/><br/>
+
+
+
